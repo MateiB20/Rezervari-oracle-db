@@ -1,0 +1,87 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="3ABC9288-B52C-07B3-1402-D62483E1136E" name="Log_mentenanta">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 16:17:22 UTC</createdTime>
+<generatorID>A7B31095-70F3-58F5-81D5-83438334C4A5</generatorID>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id" id="03AD26DB-4EA1-451B-1C70-7596BC676A0D">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 16:17:22 UTC</createdTime>
+<generatorID>A499DAFC-EB0A-1550-DEBD-77CB397E7A91</generatorID>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>4A6B6537-8CEE-D349-39E6-3DB3333D0051</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="descriere" id="5E888E63-BAB5-C98F-6A2C-F7837D5253CE">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 16:17:22 UTC</createdTime>
+<generatorID>0B9FCEDC-2A85-08F1-F10E-30076423CF62</generatorID>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>9F15FADF-E27D-9E0E-3B5A-65DED8E0B217</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="data_log" id="4267B4D9-BF1F-24C4-EA81-C5F94C09AF5B">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 16:17:22 UTC</createdTime>
+<generatorID>7B43CEBF-5145-C111-45EF-29034552E42A</generatorID>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="resursa_id" id="D2872F25-2F72-6DCC-5FEE-459EFB266457">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 16:17:22 UTC</createdTime>
+<generatorID>2856AD09-056C-1C4C-48D5-B687BCE6A1A6</generatorID>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>4A6B6537-8CEE-D349-39E6-3DB3333D0051</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="3A4B3060-665E-5F21-1820-B3F1B03E8C42" referredColumn="9CE74454-833B-F6E5-C8A2-D3A0E5CE84D6"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="2B77109B-4566-379C-7E4F-86BEC3C13062" name="Log_mentenanta_PK">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 16:17:22 UTC</createdTime>
+<generatorID>1A0D8C35-DE1F-1B59-2955-B838BFF0D045</generatorID>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="03AD26DB-4EA1-451B-1C70-7596BC676A0D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="18CC8342-80C3-5896-E6BB-78E5B2DB632B" name="Log_mentenanta_Resurse_FK">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 16:17:22 UTC</createdTime>
+<generatorID>C64BD27E-5620-0614-31F6-9374F2FF7FEE</generatorID>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D2872F25-2F72-6DCC-5FEE-459EFB266457"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

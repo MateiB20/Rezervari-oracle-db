@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_resurse_log_mentenanta" directorySegmentName="seg_0" id="C64BD27E-5620-0614-31F6-9374F2FF7FEE">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 15:33:14 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<engineerTo>
+<item key="8B4DD8E8-150A-83B9-903A-4881FA76BBFE" value="true"/>
+</engineerTo>
+<sourcePk>4477393F-35CA-B56F-63F5-07138C40EC32</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>5745ED0B-E27C-0C07-B8A2-C65BA511701D</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>A7B31095-70F3-58F5-81D5-83438334C4A5</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

@@ -1,0 +1,71 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="B65F6F7E-7C91-3ADE-D08A-99EED31B8E1E" name="Tipuri_resurse">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 15:19:17 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<engineerTo>
+<item key="8B4DD8E8-150A-83B9-903A-4881FA76BBFE" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id" id="3B7A224D-0904-965E-F3B3-B313D12812D3">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 15:19:43 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<engineerTo>
+<item key="8B4DD8E8-150A-83B9-903A-4881FA76BBFE" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>4A6B6537-8CEE-D349-39E6-3DB3333D0051</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="denumire" id="E0F6A057-FDCF-2A3B-6D05-3BDEB29CC5C0">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 15:19:50 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<engineerTo>
+<item key="8B4DD8E8-150A-83B9-903A-4881FA76BBFE" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>9F15FADF-E27D-9E0E-3B5A-65DED8E0B217</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pret_ora" id="6662E261-DE90-F1BB-4C28-6D0C8AA800E1">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 15:19:55 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<engineerTo>
+<item key="8B4DD8E8-150A-83B9-903A-4881FA76BBFE" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>81BE719A-FD69-5E5E-80D0-866A50161647</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="6B2F74FD-3824-4837-5F1A-BE117D630D58" name="Tipuri_resurse PK">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 15:20:17 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<engineerTo>
+<item key="8B4DD8E8-150A-83B9-903A-4881FA76BBFE" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>3B7A224D-0904-965E-F3B3-B313D12812D3</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

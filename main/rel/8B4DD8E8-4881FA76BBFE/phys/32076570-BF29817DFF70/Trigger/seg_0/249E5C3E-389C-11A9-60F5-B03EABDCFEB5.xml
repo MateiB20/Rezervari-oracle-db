@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="cancel_reservation" directorySegmentName="seg_0" id="249E5C3E-389C-11A9-60F5-B03EABDCFEB5">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:22:25 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<actions>DELETE</actions>
+<body><![CDATA[CREATE OR REPLACE TRIGGER cancel_reservation
+	AFTER DELETE ON Rezervari 
+	FOR EACH ROW
+DECLARE
+BEGIN
+    update Membri set sold_portofel=sold_portofel+:old.cost_total where id=:old.membru_id;
+END;]]></body>
+<triggerTime>AFTER</triggerTime>
+<table>240E7227-EE74-CD99-E107-2542F34084D1</table>
+</TriggerOraclev10g>

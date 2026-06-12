@@ -1,0 +1,98 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="2489A969-C914-EE2E-E877-CB0082648F85" name="Plati">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 16:17:22 UTC</createdTime>
+<generatorID>BF64A2B9-B519-C066-5D28-39472693D1F8</generatorID>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id" id="C110FE1C-F7F3-88AC-25D0-9AC8C2C1B7E0">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 16:17:22 UTC</createdTime>
+<generatorID>0A438A13-691D-6CA2-5EBA-593E0FEFB85C</generatorID>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>4A6B6537-8CEE-D349-39E6-3DB3333D0051</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="data_plata" id="81B65A89-3112-A670-5D1C-1A1B28427D5D">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 16:17:22 UTC</createdTime>
+<generatorID>9BE1F5A3-F4C2-743D-E409-A28CF5D28776</generatorID>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="suma" id="0C3FEEF5-7591-80CE-D642-1367CCB9A044">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 16:17:22 UTC</createdTime>
+<generatorID>860114E5-786E-12A7-9C4E-957CFFA90AB0</generatorID>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>81BE719A-FD69-5E5E-80D0-866A50161647</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="rezervare_id" id="659FE4F3-AE4E-7E5D-39F8-816141AFE906">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 16:17:22 UTC</createdTime>
+<generatorID>04E67EB9-DB2F-CDBF-CBED-7DAC75F24F92</generatorID>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>4A6B6537-8CEE-D349-39E6-3DB3333D0051</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="05E66232-A54B-3098-7410-D60C3566BCB2" referredColumn="C102AB65-248A-7378-F1B7-42A3CB19B864"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="D4AA336A-E9CB-C09C-DE49-86F933C96553" name="Plati_PK">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 16:17:22 UTC</createdTime>
+<generatorID>DFFD2B38-C0AB-1723-3094-18EF119B0B52</generatorID>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C110FE1C-F7F3-88AC-25D0-9AC8C2C1B7E0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A7593929-B0CB-CE58-1BEE-DA58CD8A2EAC" name="Plati__IDX">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 16:17:22 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>8B0F86A4-894A-6E1E-2CA2-D87843CCE615</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="659FE4F3-AE4E-7E5D-39F8-816141AFE906"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="06E3ED9A-3885-9997-A26D-827812EA8334" name="Plati_Rezervari_FK">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 16:17:22 UTC</createdTime>
+<generatorID>8B0F86A4-894A-6E1E-2CA2-D87843CCE615</generatorID>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="659FE4F3-AE4E-7E5D-39F8-816141AFE906"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

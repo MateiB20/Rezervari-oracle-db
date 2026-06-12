@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_tipuri_resurse_resurse" directorySegmentName="seg_0" id="A79F88D9-0956-1A64-18A4-88AC5F40FC75">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 15:32:17 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<engineerTo>
+<item key="8B4DD8E8-150A-83B9-903A-4881FA76BBFE" value="true"/>
+</engineerTo>
+<sourcePk>6B2F74FD-3824-4837-5F1A-BE117D630D58</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>B65F6F7E-7C91-3ADE-D08A-99EED31B8E1E</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>5745ED0B-E27C-0C07-B8A2-C65BA511701D</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

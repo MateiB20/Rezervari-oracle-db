@@ -1,0 +1,36 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev11g class="oracle.dbtools.crest.model.design.storage.oracle.v11g.TableProxyOraclev11g" name="Tipuri_resurse" directorySegmentName="seg_0" id="C3AB2973-E7FB-C65F-AEF0-F63E968CAB9B">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:18:51 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="denumire" id="074A0E7E-EA64-7528-81D5-C12A3BCD7A5B">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:18:51 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="pret_ora" id="7AE34536-25EE-B783-E901-5543AAB41D85">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:18:51 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="id" id="D3B075C9-ECD5-AFAF-54E5-51AAFC385491">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:18:51 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="Tipuri_resurse_PK" id="5B8B5BA2-47C7-E1F1-38BA-CA5FEF54DF33">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:18:51 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev11g>

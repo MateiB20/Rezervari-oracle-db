@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="DAE49F93-B866-E5A9-FB2E-71E21C66A91E" containerWithKeyObject="7C693705-4D8A-ADAB-5AD7-505E6D09B809" localFKIndex="954D38CA-51BE-E111-B4E6-482052B2A810" name="Resurse_Tipuri_resurse_FK">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 16:17:22 UTC</createdTime>
+<generatorID>A79F88D9-0956-1A64-18A4-88AC5F40FC75</generatorID>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<referredTableLongName>Tipuri_resurse</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>C3AB2973-E7FB-C65F-AEF0-F63E968CAB9B</referredTableID>
+<keyObject>5B8B5BA2-47C7-E1F1-38BA-CA5FEF54DF33</keyObject>
+<referredKeyID>5B8B5BA2-47C7-E1F1-38BA-CA5FEF54DF33</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,112 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="B518ACA0-7913-D5C7-E6B5-FB701C161A02" name="Rezervari">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 15:21:38 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<engineerTo>
+<item key="8B4DD8E8-150A-83B9-903A-4881FA76BBFE" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id" id="C61352A3-308A-8814-82CF-F3A9A6C46C4F">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 15:21:50 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<engineerTo>
+<item key="8B4DD8E8-150A-83B9-903A-4881FA76BBFE" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>4A6B6537-8CEE-D349-39E6-3DB3333D0051</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="data_start" id="47CD976E-047C-A69B-CF7F-302EF79D5402">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 15:22:13 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<engineerTo>
+<item key="8B4DD8E8-150A-83B9-903A-4881FA76BBFE" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nr_zile" id="72DAC028-7315-8469-69A6-5244820A6810">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 15:22:28 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<engineerTo>
+<item key="8B4DD8E8-150A-83B9-903A-4881FA76BBFE" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>81BE719A-FD69-5E5E-80D0-866A50161647</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cost_total" id="86D0D661-EACB-95A3-F323-99FA34F864EC">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 15:22:36 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<engineerTo>
+<item key="8B4DD8E8-150A-83B9-903A-4881FA76BBFE" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>81BE719A-FD69-5E5E-80D0-866A50161647</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id1" id="646A5FC1-2416-E3C8-2AE3-3079C5E39191">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 15:28:19 UTC</createdTime>
+<generatorID>F8DAD344-C919-A7E6-B773-A5F87FB58D83</generatorID>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<engineerTo>
+<item key="8B4DD8E8-150A-83B9-903A-4881FA76BBFE" value="true"/>
+</engineerTo>
+<referedAttribute>A4B03208-68E2-5B42-0DCF-029836B8C082</referedAttribute>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>4A6B6537-8CEE-D349-39E6-3DB3333D0051</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id2" id="6796D25F-8F89-BEE4-8992-C3BC494E549C">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 15:34:27 UTC</createdTime>
+<generatorID>9534D996-961F-A177-D1C1-0858ECE78640</generatorID>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<engineerTo>
+<item key="8B4DD8E8-150A-83B9-903A-4881FA76BBFE" value="true"/>
+</engineerTo>
+<referedAttribute>385FF428-CC86-876B-87C9-4453130AF8B2</referedAttribute>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>4A6B6537-8CEE-D349-39E6-3DB3333D0051</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="BE977F73-4187-9C08-5FB6-009A83573EBE" name="Rezervari PK">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 15:22:03 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<engineerTo>
+<item key="8B4DD8E8-150A-83B9-903A-4881FA76BBFE" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>C61352A3-308A-8814-82CF-F3A9A6C46C4F</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,27 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="modify_money" directorySegmentName="seg_0" id="FF5C166D-B22A-0C59-592F-D98741115BA5">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:21:38 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<actions>INSERT, UPDATE</actions>
+<body><![CDATA[CREATE OR REPLACE TRIGGER modify_money
+	AFTER INSERT OR UPDATE OF nr_zile ON Rezervari 
+	FOR EACH ROW
+DECLARE
+    dummy_tip_resursa NUMBER;
+    dummy_pret_ora NUMBER;
+    dummy_diferenta NUMBER;
+BEGIN
+    IF inserting THEN 
+        dummy_diferenta:=0;
+    ELSE
+        dummy_diferenta:=:old.nr_zile;
+    END IF;
+    select tip_id into dummy_tip_resursa from Resurse where id=:new.resursa_id;
+    select pret_ora into dummy_pret_ora from Tipuri_resurse where id=dummy_tip_resursa;
+    update Membri set sold_portofel=sold_portofel-dummy_pret_ora*8*(:new.nr_zile-dummy_diferenta) where id=:new.membru_id;
+END;]]></body>
+<triggerTime>AFTER</triggerTime>
+<columns>C43B4BBB-43D2-F85A-38F5-FEEE43B5F56F</columns>
+<table>240E7227-EE74-CD99-E107-2542F34084D1</table>
+</TriggerOraclev10g>

@@ -1,0 +1,41 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev11g class="oracle.dbtools.crest.model.design.storage.oracle.v11g.TableProxyOraclev11g" name="Membri" directorySegmentName="seg_0" id="829F3263-5F9B-D47A-1A15-BE647A8E36E1">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:18:51 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="id" id="36095A62-60F3-0F5C-A136-28DC1CD3198E">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:18:51 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="email" id="80A900A7-B854-8DEE-735D-F2695A9A10F0">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:18:51 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="sold_portofel" id="9FCE7A96-7B1F-6D77-3B61-5AEF79A5332F">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:18:51 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="nume" id="DC65A335-E663-56E1-63BD-20F87C609CF6">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:18:51 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="Membri_PK" id="157CA987-08E0-E124-B0F6-662AB69BEB87">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:18:51 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev11g>

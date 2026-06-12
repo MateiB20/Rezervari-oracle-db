@@ -1,0 +1,51 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="check_date_money_resource" directorySegmentName="seg_0" id="3E0D859F-31E4-D3EA-A5DB-856CA2A734E4">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:20:59 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<actions>INSERT, UPDATE</actions>
+<body><![CDATA[CREATE OR REPLACE TRIGGER check_date_money_resource
+	BEFORE INSERT OR UPDATE OF nr_zile, resursa_id, data_start ON Rezervari 
+	FOR EACH ROW
+DECLARE
+    dummy_rezervari NUMBER;
+    dummy_tip_resursa NUMBER;
+    dummy_pret_ora NUMBER;
+    dummy_sold NUMBER;
+    Deja_rezervat EXCEPTION;
+    Resursa_indisponibila EXCEPTION;
+    Fonduri_insuficiente EXCEPTION;
+    dummy_status VARCHAR(30);
+    dummy_diferenta NUMBER;
+BEGIN
+    select count(*) into dummy_rezervari from Resurse where id=:new.resursa_id;
+    IF dummy_rezervari=0 THEN
+        RAISE Resursa_indisponibila; 
+    END IF;
+    select status, tip_id into dummy_status, dummy_tip_resursa from Resurse where id=:new.resursa_id;
+    IF dummy_status!='Disponibil' THEN 
+        RAISE Resursa_indisponibila; 
+    END IF;
+    select pret_ora into dummy_pret_ora from Tipuri_resurse where id=dummy_tip_resursa;
+    select sold_portofel into dummy_sold from Membri where id=:new.membru_id;
+    IF inserting THEN 
+        dummy_diferenta:=0;
+    ELSE
+        dummy_diferenta:=:old.nr_zile;
+    END IF;
+    IF dummy_sold<dummy_pret_ora*8*(:new.nr_zile-dummy_diferenta) THEN
+        RAISE Fonduri_insuficiente;
+    END IF;
+    :new.cost_total:=dummy_pret_ora*8*:new.nr_zile;
+    EXCEPTION
+        WHEN Deja_rezervat THEN
+            RAISE_APPLICATION_ERROR(-20324, 'Rezervarea cu data_start '||:new.data_start||' pentru '||:new.nr_zile||' zile nu e valida');
+        WHEN Resursa_indisponibila THEN
+            RAISE_APPLICATION_ERROR(-20325, 'Resursa cu id-ul '||:new.resursa_id||' nu exista sau este indisponibila ');
+        WHEN Fonduri_insuficiente THEN
+            RAISE_APPLICATION_ERROR(-20326, 'Fonduri insuficiente');
+END;]]></body>
+<triggerTime>BEFORE</triggerTime>
+<columns>C43B4BBB-43D2-F85A-38F5-FEEE43B5F56F, F016B74D-D602-287A-6462-9D07CBEF6B6B</columns>
+<table>240E7227-EE74-CD99-E107-2542F34084D1</table>
+</TriggerOraclev10g>

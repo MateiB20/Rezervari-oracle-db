@@ -1,0 +1,73 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="829F3263-5F9B-D47A-1A15-BE647A8E36E1" name="Membri">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 16:17:22 UTC</createdTime>
+<generatorID>FD870AD5-0E4F-1492-CC79-454C3FD544E2</generatorID>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id" id="36095A62-60F3-0F5C-A136-28DC1CD3198E">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 16:17:22 UTC</createdTime>
+<generatorID>A4B03208-68E2-5B42-0DCF-029836B8C082</generatorID>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>4A6B6537-8CEE-D349-39E6-3DB3333D0051</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nume" id="DC65A335-E663-56E1-63BD-20F87C609CF6">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 16:17:22 UTC</createdTime>
+<generatorID>31488700-0E34-52A3-2D82-6F3A1DE96D7A</generatorID>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>9F15FADF-E27D-9E0E-3B5A-65DED8E0B217</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="email" id="80A900A7-B854-8DEE-735D-F2695A9A10F0">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 16:17:22 UTC</createdTime>
+<generatorID>6BABB7D3-CDED-EF56-79C0-AB45C427BA7D</generatorID>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>9F15FADF-E27D-9E0E-3B5A-65DED8E0B217</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="sold_portofel" id="9FCE7A96-7B1F-6D77-3B61-5AEF79A5332F">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 16:17:22 UTC</createdTime>
+<generatorID>C7B0A5BC-D462-D146-A7A2-380BDC832CE7</generatorID>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>81BE719A-FD69-5E5E-80D0-866A50161647</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="157CA987-08E0-E124-B0F6-662AB69BEB87" name="Membri_PK">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 16:17:22 UTC</createdTime>
+<generatorID>6F7DD53E-C942-AF26-0425-2F70F9CD04CC</generatorID>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="36095A62-60F3-0F5C-A136-28DC1CD3198E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

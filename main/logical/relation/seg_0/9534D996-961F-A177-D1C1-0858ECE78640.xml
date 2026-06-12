@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_resurse_rezervari" directorySegmentName="seg_0" id="9534D996-961F-A177-D1C1-0858ECE78640">
+<createdBy>user</createdBy>
+<createdTime>2026-05-07 15:34:27 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<engineerTo>
+<item key="8B4DD8E8-150A-83B9-903A-4881FA76BBFE" value="true"/>
+</engineerTo>
+<sourcePk>4477393F-35CA-B56F-63F5-07138C40EC32</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>5745ED0B-E27C-0C07-B8A2-C65BA511701D</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>B518ACA0-7913-D5C7-E6B5-FB701C161A02</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

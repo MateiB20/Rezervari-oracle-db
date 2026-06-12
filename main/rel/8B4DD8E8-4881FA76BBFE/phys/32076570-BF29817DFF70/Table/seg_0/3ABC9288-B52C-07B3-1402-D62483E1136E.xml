@@ -1,0 +1,48 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev11g class="oracle.dbtools.crest.model.design.storage.oracle.v11g.TableProxyOraclev11g" name="Log_mentenanta" directorySegmentName="seg_0" id="3ABC9288-B52C-07B3-1402-D62483E1136E">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:18:51 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="id" id="03AD26DB-4EA1-451B-1C70-7596BC676A0D">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:18:51 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="data_log" id="4267B4D9-BF1F-24C4-EA81-C5F94C09AF5B">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:18:51 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="descriere" id="5E888E63-BAB5-C98F-6A2C-F7837D5253CE">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:18:51 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="resursa_id" id="D2872F25-2F72-6DCC-5FEE-459EFB266457">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:18:51 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="Log_mentenanta_Resurse_FK" id="18CC8342-80C3-5896-E6BB-78E5B2DB632B">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:18:51 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="Log_mentenanta_PK" id="2B77109B-4566-379C-7E4F-86BEC3C13062">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:18:51 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev11g>

@@ -1,0 +1,28 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<PackageOracle class="oracle.dbtools.crest.model.design.storage.oracle.PackageOracle" name="logica_business_rezervari" directorySegmentName="seg_0" id="E41E71E4-2B9D-34E5-0FA4-20655260B929">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:24:07 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<source>CREATE OR REPLACE PACKAGE logica_business_rezervari AS
+    PROCEDURE flux(p_membru_id NUMBER, p_resursa_id NUMBER, p_data_start DATE, p_nr_zile NUMBER);
+END;</source>
+<body class="oracle.dbtools.crest.model.design.storage.oracle.PackageBodyOracle" name="logica_business_rezervari" id="E41E71E4-2B9D-34E5-0FA4-20655260B929">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:24:58 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<source>CREATE OR REPLACE PACKAGE BODY logica_business_rezervari AS
+    PROCEDURE flux(p_membru_id NUMBER, p_resursa_id NUMBER, p_data_start DATE, p_nr_zile NUMBER) IS
+        v_id_rezervare NUMBER;
+        v_id_plata NUMBER;
+        v_cost_calculat NUMBER;
+    BEGIN
+        package_rezervari.add_rezervare(v_id_rezervare, p_membru_id, p_resursa_id, p_data_start, p_nr_zile);
+        select cost_total into v_cost_calculat from Rezervari where id = v_id_rezervare;
+        select NVL(max(id), 0) + 1 into v_id_plata from Plati;
+        insert into Plati (id, data_plata, suma, rezervare_id) values (v_id_plata, p_data_start, v_cost_calculat, v_id_rezervare);
+        DBMS_OUTPUT.PUT_LINE(&apos;Tranzactie realizata cu succes pentru Rezervarea: &apos; || v_id_rezervare);
+    END;
+END
+;</source>
+</body>
+</PackageOracle>

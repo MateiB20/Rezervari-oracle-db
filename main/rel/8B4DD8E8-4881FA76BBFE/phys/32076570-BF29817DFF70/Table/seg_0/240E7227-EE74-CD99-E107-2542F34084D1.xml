@@ -1,0 +1,63 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev11g class="oracle.dbtools.crest.model.design.storage.oracle.v11g.TableProxyOraclev11g" name="Rezervari" directorySegmentName="seg_0" id="240E7227-EE74-CD99-E107-2542F34084D1">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:18:51 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="membru_id" id="75D8B135-ECF7-E294-845A-1E3F51B6DFF3">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:18:51 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="cost_total" id="9900909E-1366-FFA9-4109-46A3BF84AECC">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:18:51 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="data_start" id="A00CD3EA-A14B-3A9B-96E0-70649F9CA649">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:18:51 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="id" id="C102AB65-248A-7378-F1B7-42A3CB19B864">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:18:51 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="nr_zile" id="C43B4BBB-43D2-F85A-38F5-FEEE43B5F56F">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:18:51 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="resursa_id" id="F016B74D-D602-287A-6462-9D07CBEF6B6B">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:18:51 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="Rezervari_Resurse_FK" id="68EBBADC-718C-5F75-AEA9-FF5DFFC9639A">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:18:51 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="Rezervari_Membri_FK" id="CF5ABB87-5538-43AD-7220-2263F1CCF720">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:18:51 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="Rezervari_PK" id="6F43B51A-50EB-76E8-443B-A4A6DF9E8FDE">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:18:51 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev11g>

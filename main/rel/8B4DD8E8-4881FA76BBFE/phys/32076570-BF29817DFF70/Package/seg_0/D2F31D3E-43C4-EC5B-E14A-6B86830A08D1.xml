@@ -1,0 +1,85 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<PackageOracle class="oracle.dbtools.crest.model.design.storage.oracle.PackageOracle" name="package_rezervari" directorySegmentName="seg_0" id="D2F31D3E-43C4-EC5B-E14A-6B86830A08D1">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:22:56 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<source>CREATE OR REPLACE PACKAGE package_rezervari AS
+    PROCEDURE valideaza_suprapunere(p_id NUMBER, p_membru_id NUMBER, p_resursa_id NUMBER, p_data_start DATE, p_nr_zile NUMBER);
+    PROCEDURE add_rezervare(p_id OUT NUMBER, p_membru_id NUMBER, p_resursa_id NUMBER, p_data_start DATE, p_nr_zile NUMBER);
+    PROCEDURE delete_rezervare(p_rezervare_id NUMBER);
+    PROCEDURE update_zile_rezervare(p_rezervare_id NUMBER, p_new_nr_zile NUMBER);
+    PROCEDURE update_rezervare_completa(p_id NUMBER, p_new_data DATE, p_new_nr_zile NUMBER);
+    PROCEDURE cursor_rezervari(p_membru_id NUMBER);
+END;</source>
+<body class="oracle.dbtools.crest.model.design.storage.oracle.PackageBodyOracle" name="package_rezervari" id="D2F31D3E-43C4-EC5B-E14A-6B86830A08D1">
+<createdBy>user</createdBy>
+<createdTime>2026-05-28 15:24:40 UTC</createdTime>
+<ownerDesignName>proiect_Bărîlă_Dorneanu_1409B</ownerDesignName>
+<source>CREATE OR REPLACE PACKAGE BODY package_rezervari AS
+    PROCEDURE valideaza_suprapunere(p_id NUMBER, p_membru_id NUMBER, p_resursa_id NUMBER, p_data_start DATE, p_nr_zile NUMBER) IS
+        v_count NUMBER;
+    BEGIN
+        SELECT count(*) INTO v_count FROM Rezervari 
+        WHERE resursa_id = p_resursa_id 
+        AND id != p_id
+        AND data_start &lt;= (p_data_start + p_nr_zile) 
+        AND p_data_start &lt;= (data_start + nr_zile);
+    
+        IF v_count &gt; 0 THEN
+            RAISE_APPLICATION_ERROR(-20324, &apos;Eroare: Rezervare suprapusa&apos;);
+        END IF;
+    END;
+        
+    PROCEDURE add_rezervare(p_id OUT NUMBER, p_membru_id NUMBER, p_resursa_id NUMBER, p_data_start DATE, p_nr_zile NUMBER) IS
+    BEGIN
+        valideaza_suprapunere(0, p_membru_id, p_resursa_id, p_data_start, p_nr_zile);
+        select NVL(MAX(id), 0) + 1 into p_id from Rezervari;
+        INSERT INTO Rezervari (id, data_start, nr_zile, cost_total, membru_id, resursa_id) VALUES (p_id, p_data_start, p_nr_zile, 0, p_membru_id, p_resursa_id);
+    END;
+
+    PROCEDURE update_zile_rezervare(p_rezervare_id  NUMBER, p_new_nr_zile  NUMBER) IS
+        v_count NUMBER;
+        v_resursa_id NUMBER;
+        v_data_start DATE;
+    BEGIN
+        SELECT resursa_id, data_start INTO v_resursa_id, v_data_start 
+        FROM Rezervari WHERE id = p_rezervare_id;
+        SELECT count(*) INTO v_count FROM Rezervari 
+        WHERE id != p_rezervare_id 
+        AND resursa_id = v_resursa_id
+        AND data_start &lt;= v_data_start + p_new_nr_zile 
+        AND v_data_start &lt;= data_start + nr_zile;
+        IF v_count &gt; 0 THEN
+            RAISE_APPLICATION_ERROR(-20324, &apos;Rezervarea nu mai e valida&apos;);
+        END IF;
+        UPDATE Rezervari SET nr_zile = p_new_nr_zile WHERE id = p_rezervare_id;
+    END;
+
+    PROCEDURE update_rezervare_completa(p_id NUMBER, p_new_data DATE, p_new_nr_zile NUMBER) IS
+    	v_res_id NUMBER;
+    BEGIN
+        SELECT resursa_id INTO v_res_id FROM Rezervari WHERE id = p_id;    
+            valideaza_suprapunere(p_id, NULL, v_res_id, p_new_data, p_new_nr_zile); 
+        UPDATE Rezervari 
+        SET data_start = p_new_data, 
+            nr_zile = p_new_nr_zile 
+        WHERE id = p_id;
+    END;
+
+    PROCEDURE delete_rezervare(p_rezervare_id NUMBER) IS
+    BEGIN
+        delete from Plati where rezervare_id = p_rezervare_id;
+        delete from Rezervari where id = p_rezervare_id;
+    END;
+
+    PROCEDURE cursor_rezervari(p_membru_id NUMBER) IS
+        cursor c_date is select r.id, r.data_start, r.cost_total, m.nume from Rezervari r, Membri m where r.membru_id = m.id and m.id = p_membru_id;
+    BEGIN
+        FOR r_reg IN c_date LOOP
+            DBMS_OUTPUT.PUT_LINE(&apos;Membru: &apos;||r_reg.nume||&apos; Rezervarea: &apos;||r_reg.id||&apos; Cost: &apos;||r_reg.cost_total);
+        END LOOP;
+    END;
+END;
+/</source>
+</body>
+</PackageOracle>
